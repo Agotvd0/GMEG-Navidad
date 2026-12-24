@@ -272,6 +272,25 @@
             </div>
 
             <!-- Cierre inferior exacto -->
+            <!-- INICIO: CUADRO DE FOTO (NO BORRAR) -->
+            <figure class="bg-white p-3 pb-4 rounded-2xl shadow-xl border border-pink-200/90 max-w-[280px] sm:max-w-[300px] w-full mx-auto my-7 -rotate-1 hover:rotate-0 transition-transform duration-300">
+                <div class="aspect-[4/5] w-full rounded-xl overflow-hidden bg-gradient-to-br from-rose-100 via-purple-100 to-pink-100 relative flex items-center justify-center">
+                    <img id="couple-photo" src="foto.jpeg" alt="Nosotros" class="w-full h-full object-cover object-center relative z-10">
+                    <!-- Placeholder visible solo si no se encuentra la imagen en ninguna ruta -->
+                    <div id="photo-placeholder" class="hidden absolute inset-0 z-20 flex flex-col items-center justify-center p-5 text-center text-[#881337]/80">
+                        <svg class="w-12 h-12 mb-2 text-[#881337]/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                        <p class="font-medium text-sm text-[#6b21a8]">Aquí se verá tu foto</p>
+                        <p class="text-[11px] text-[#3b1f38]/70 mt-1">Archivo: foto.jpeg en la misma carpeta</p>
+                    </div>
+                </div>
+                <figcaption class="font-script text-2xl text-[#881337] text-center mt-3 leading-none">
+                    Nosotros ❤️
+                </figcaption>
+            </figure>
+            <!-- FIN: CUADRO DE FOTO -->
             <div class="mt-8 pt-6 border-t border-pink-200/80 text-center">
                 <p class="font-script text-2xl sm:text-[27px] leading-snug text-[#831843]">
                     Ahora vamos por un 2027 disfrutando de cada salida y momento juntos, te mando un abrazo bien apretado y muchos besitos.
